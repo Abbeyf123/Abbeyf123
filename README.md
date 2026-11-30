@@ -1,24 +1,176 @@
-# 💫 About Me:
-Front-End Developer with 4 years of experience building modern, performant, and accessible web applications using React, NextJs, TypeScript, Tailwind CSS, Zustand, SWR, jest, React-testing library and so much more.<br>Passionate about clean architecture, maintainable code, and pixel-perfect UI.<br><br>I focus on creating production-grade applications that follow industry standards using ESLint + Prettier, enforcing a11y and WCAG standards, <br>setting up CI pipelines, agile methodologies, ensuring test coverage with Jest<br> and React Testing Library SEO optimization and so much more<br><br>I’m currently diving deeper into SaaS-grade development, <br>combining design precision with engineering discipline to <br>deliver high-quality experiences users love.<br><br>📫 Open to collaborating on front-end projects, SaaS apps,<br> or UI/UX-driven builds that demand attention to detail and modern best practices.<br>
+# 👋 Hey, I'm Alex Abbey
 
+### Full-Stack Next.js Developer | AI-Powered SaaS Builder
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.threads.net/@projectlabsofficial) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/oladejo-shittu-31a97b347) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:oladejoshittu2020@gmail.com) 
+I build modern web applications and AI-powered products that solve real problems.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Abbeyf123&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Abbeyf123&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Abbeyf123&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+My focus goes beyond making features work. I think about **architecture, performance, security, reliability, cost, and user experience** — the things that turn a promising idea into software people can actually use.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abbeyf123&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I enjoy building from the ground up, integrating AI into practical workflows, and taking products from concept to deployment.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+\<p align="left">   \<a href="[https://portfolio.alex.site/](https://portfolio.alex.site/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/alex-brad-31a97b347](https://www.linkedin.com/in/alex-brad-31a97b347)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/Abbeyf123](https://github.com/Abbeyf123)">     \<img src="[https://img.shields.io/badge/GitHub-Abbeyf123-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Abbeyf123-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Abbeyf123&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+### 📦 [Stokly](https://stokly.website)
+
+**AI-Powered Inventory Management · RAG · Semantic Search**
+
+An AI-powered inventory management system that connects business data and documents with intelligent search and AI interactions.
+
+- Architected and built a RAG system for working with inventory, orders, suppliers, and company documents.
+- Implemented embeddings and vector similarity search to retrieve relevant information.
+- Built PDF processing workflows with background jobs, retry handling, and real-time status updates.
+- Integrated AI tools to help users interact with business data.
+
+**Stack**
+
+
+
+
+
+
+\
+
+
+[**Explore Stokly →**](https://stokly.website)
+
+---
+
+### 📄 [Resumepadi](https://www.resumepadi.com/)
+
+**AI-Powered Resume & Career Platform**
+
+A career platform focused on making resume improvement and AI-assisted career tools more accessible, particularly for the African market.
+
+- Developing workflows for resume creation and AI-assisted improvement.
+- Building toward resume analysis, ATS feedback, and cover-letter generation.
+- Focusing on a modern, responsive interface and an accessible user experience.
+
+**Stack**
+
+
+
+
+
+\
+
+
+[**Explore Resumepadi →**](https://www.resumepadi.com/)
+
+---
+
+### 🦷 [DentSnap](https://www.dentsnap.site/)
+
+**AI-Powered Dental Appointment Booking**
+
+A dental platform designed to make finding dental care and scheduling appointments feel effortless.
+
+- Focused on simplifying the process of discovering dental care and scheduling appointments.
+- Uses a modern web application stack with authentication and email integrations.
+- Designed around a smooth, accessible experience for patients and dental professionals.
+
+**Stack**
+
+
+
+
+\
+
+
+[**Explore DentSnap →**](https://www.dentsnap.site/)
+
+---
+
+## 🧰 Tech Stack
+
+### Frontend Development
+
+\<p>   \<img src="[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js\&logoColor=white)" alt="Next.js" />   \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS" />   \<img src="[https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square\&logo=shadcnui\&logoColor=white)" alt="shadcn/ui" /> \</p>
+
+### Backend, Data & Authentication
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" alt="PostgreSQL" />
+&#x20; \<img src="[https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black](https://img.shields.io/badge/Neon-00E599?style=flat-square\&logo=neon\&logoColor=black)" alt="Neon" />
+&#x20; \<img src="[https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white](https://img.shields.io/badge/Prisma-2D3748?style=flat-square\&logo=prisma\&logoColor=white)" alt="Prisma" />
+&#x20; \<img src="[https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square\&logo=drizzle\&logoColor=black)" alt="Drizzle ORM" />
+&#x20; \<img src="[https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square\&logo=clerk\&logoColor=white)" alt="Clerk" />
+\</p>
+
+### AI Engineering
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square\&logo=vercel\&logoColor=white)" alt="Vercel AI SDK" />
+&#x20; \<img src="[https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)" alt="Google Gemini" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-7353BA?style=flat-square](https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-7353BA?style=flat-square)" alt="RAG" />
+\</p>
+
+- Retrieval-augmented generation and semantic search
+- Embeddings and vector similarity
+- AI tool calling and structured data retrieval
+- Document ingestion and background processing
+
+### Infrastructure, Payments & Quality
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)" alt="Vercel" />
+&#x20; \<img src="[https://img.shields.io/badge/Trigger.dev-111111?style=flat-square&logo=triggerdotdev&logoColor=white](https://img.shields.io/badge/Trigger.dev-111111?style=flat-square\&logo=triggerdotdev\&logoColor=white)" alt="Trigger.dev" />
+&#x20; \<img src="[https://img.shields.io/badge/Upstash-00E9A3?style=flat-square&logo=upstash&logoColor=black](https://img.shields.io/badge/Upstash-00E9A3?style=flat-square\&logo=upstash\&logoColor=black)" alt="Upstash" />
+&#x20; \<img src="[https://img.shields.io/badge/Paystack-00C3F7?style=flat-square&logo=paystack&logoColor=white](https://img.shields.io/badge/Paystack-00C3F7?style=flat-square\&logo=paystack\&logoColor=white)" alt="Paystack" />
+&#x20; \<img src="[https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white](https://img.shields.io/badge/Jest-C21325?style=flat-square\&logo=jest\&logoColor=white)" alt="Jest" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square\&logo=githubcopilot\&logoColor=white)" alt="GitHub Copilot" />
+\</p>
+
+---
+
+## 🧠 How I Think About Software
+
+I build with production realities in mind.
+
+| Principle           | My approach                                                               |
+| ------------------- | ------------------------------------------------------------------------- |
+| **Architecture**    | Clear boundaries, reusable modules, and maintainable systems.             |
+| **Performance**     | Efficient rendering, optimized data access, and responsive interfaces.    |
+| **Security**        | Input validation, authorization, and responsible data handling.           |
+| **Reliability**     | Error handling, retries, idempotency, and predictable application states. |
+| **Cost**            | Thoughtful choices around AI models, databases, and third-party services. |
+| **User experience** | Accessible interfaces that remain useful beyond the happy path.           |
+
+I'm particularly interested in building AI-powered products, engineering practical RAG systems, and designing reusable modules for modern Next.js applications.
+
+---
+
+## 📊 GitHub Overview
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Abbeyf123&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Abbeyf123\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub statistics for Abbeyf123" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Abbeyf123&layout=compact&hide_border=true&theme=transparent&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=Abbeyf123\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=6)" alt="Most-used programming languages for Abbeyf123" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Abbeyf123&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Abbeyf123\&theme=transparent\&hide_border=true)" alt="GitHub contribution streak for Abbeyf123" />
+\</p>
+
+---
+
+## 🤝 Let's Build Something Useful
+
+I'm interested in opportunities to build meaningful products, collaborate with thoughtful teams, and help founders turn ideas into working software.
+
+If you're hiring, need a developer for a project, or want to discuss AI-powered applications, let's connect.
+
+\<p align="left">
+&#x20; \<a href="[https://portfolio.alex.site/](https://portfolio.alex.site/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore%20My%20Work-111111?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore%20My%20Work-111111?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/alex-brad-31a97b347](https://www.linkedin.com/in/alex-brad-31a97b347)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Building thoughtfully. Shipping practically. Improving continuously.\</i>
+\</p>
