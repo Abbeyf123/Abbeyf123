@@ -1,14 +1,14 @@
-# Hey, I'm Alex 👋
+# Hey, I'm Abbey👋
 
-### Full-Stack Next.js Developer · AI-Powered SaaS Builder
+Full Stack Next.js Developer · AI-Powered SaaS Builder
 
-I build modern web applications that solve real problems — from polished user interfaces to AI-powered workflows, data-driven systems, and production-ready infrastructure.
+I build modern web applications that solve real problems from polished user interfaces to AI powered workflows, data driven systems, and production ready infrastructure.
 
 My focus is **building software that works beyond the demo**. I care about architecture, performance, security, reliability, cost, and user experience just as much as I care about writing clean code.
 
 I enjoy taking ideas from concept to deployment and turning complex requirements into practical, maintainable products.
 
-🌐 **[Portfolio](https://portfolio.alex.site/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/alex-brad-31a97b347)** · 📍 Nigeria
+🌐 **[Portfolio](https://portfolio.abiodun.site/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/oladejo-shittu-31a97b347)** ·
 
 ---
 
@@ -28,30 +28,16 @@ I enjoy taking ideas from concept to deployment and turning complex requirements
 
 🔗 **[Live Demo](https://stokly.website)**
 
----
 
-### 02. Sumlt AI — AI PDF Summarizer
-
-**An AI-powered SaaS that transforms lengthy PDF documents into accessible, structured summaries.**
-
-- Built a document-processing workflow that connects PDF uploads to AI-powered summarization.
-- Integrated authentication, database persistence, and subscription payments.
-- Designed an interactive summary-viewing experience and document export functionality.
-- Worked across the application lifecycle, from user experience to backend workflows and deployment.
-
-**Tech:** Next.js · React · TypeScript · Tailwind CSS · Clerk · Prisma · PostgreSQL · LangChain · Gemini · Paystack
-
-🔗 **[Visit Sumlt AI](https://sumltai.com.ng)**
 
 ---
 
-### 03. Resumepadi — AI Career Platform
+### 02. Resumepadi — AI Career Platform
 
 **An AI-powered resume and career platform designed to make professional career tools more accessible, particularly for the African market.**
 
-- Building career-focused workflows for resume creation and improvement.
-- Exploring AI-assisted resume analysis, ATS feedback, and cover-letter generation.
-- Designed around an accessible, modern interface and a practical user experience.
+- Building careervfocused workflows for resume creation and improvement.
+- Exploring AI assisted resume analysis, ATS feedback, and cover letter generation.
 
 **Tech:** Next.js · TypeScript · React · Tailwind CSS · shadcn/ui · Clerk · Prisma · Neon · AI integrations
 
@@ -59,12 +45,12 @@ I enjoy taking ideas from concept to deployment and turning complex requirements
 
 ---
 
-### 04. DentSnap — AI-Powered Dental Booking
+### 04. DentSnap  AI-Powered Dental Booking
 
 **A dental appointment platform designed to make finding dental care and scheduling appointments feel effortless.**
 
 - Focused on simplifying the experience of discovering dental care.
-- Working with modern application architecture, authentication, and email-related integrations.
+- Working with modern application architecture, AI powered voice assistant, authentication, and email integrations.
 - Building toward a smooth, reliable experience for patients and dental professionals.
 
 **Tech:** Next.js · TypeScript · PostgreSQL · Neon · Prisma · Clerk · Resend · AI integrations
@@ -98,7 +84,7 @@ I choose tools based on the problem, the architecture, and the requirements of t
 ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-- Retrieval-augmented generation (RAG)
+- Retrieval augmented generation (RAG)
 - Embeddings and vector similarity search
 - AI tool calling and structured outputs
 - Document ingestion and processing pipelines
@@ -107,7 +93,6 @@ I choose tools based on the problem, the architecture, and the requirements of t
 **Infrastructure & Product Integrations**
 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Paystack](https://img.shields.io/badge/Paystack-00C3F7?style=flat-square&logo=paystack&logoColor=white)
 ![Upstash](https://img.shields.io/badge/Upstash-00E9A3?style=flat-square&logo=upstash&logoColor=black)
 ![Trigger.dev](https://img.shields.io/badge/Trigger.dev-111111?style=flat-square&logo=triggerdotdev&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -127,14 +112,14 @@ I don't think good software is just about getting a feature to work. It's about 
 | **Performance** | Efficient rendering, optimized data access, and responsive interfaces. |
 | **Security** | Authentication, authorization, input validation, and safe handling of user data. |
 | **Reliability** | Failure handling, retries, idempotency, and clear application states. |
-| **Cost awareness** | Thoughtful use of AI models, database queries, and third-party services. |
+| **Cost awareness** | Thoughtful use of AI models, database queries, and third party services. |
 | **User experience** | Interfaces that are intuitive, accessible, and useful beyond the happy path. |
 
 ### Areas I'm Particularly Interested In
 
-- Designing production-oriented Next.js applications with the App Router.
+- Designing production oriented Next.js applications.
 - Integrating AI capabilities into useful, maintainable software.
-- Building RAG systems and document-processing pipelines.
+- Building RAG systems.
 - Designing reusable application modules and clear system boundaries.
 - Making AI-powered products practical through thoughtful performance and cost management.
 
@@ -146,9 +131,9 @@ I'm interested in opportunities to build useful products, collaborate with ambit
 
 Whether you're hiring a developer, looking for a technical collaborator, or exploring an idea for an AI-powered product, I'd be happy to connect.
 
-- 🌐 **Portfolio:** [portfolio.alex.site](https://portfolio.alex.site/)
-- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/alex-brad-31a97b347)
-- 💻 **GitHub:** [@Abbeyf123](https://github.com/Abbeyf123)
+- 🌐 **Portfolio:** [portfolio.abiodun.site](https://portfolio.abiodun.site/)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/oladejo-shittu-31a97b347)
+
 
 ---
 
