@@ -119,7 +119,7 @@ I don't think good software is just about getting a feature to work. It's about 
 
 - Designing production oriented Next.js applications.
 - Integrating AI capabilities into useful, maintainable software.
-- Building RAG systems.
+- Building RAG systems and MCP integration.
 - Designing reusable application modules and clear system boundaries.
 - Making AI-powered products practical through thoughtful performance and cost management.
 
